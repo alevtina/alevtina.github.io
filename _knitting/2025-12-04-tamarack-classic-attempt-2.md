@@ -20,6 +20,8 @@ date: 2025-12-04
 tags: []
 ---
 
+**2026-11-29**: Took me at least 6 tries to cast on for the body :zany_face::gun:
+
 **2026-11-26**: Sleeve #2 done.
 
 **2026-11-21**: Sleeve #2 underway! Stopped after the first set of increases.
