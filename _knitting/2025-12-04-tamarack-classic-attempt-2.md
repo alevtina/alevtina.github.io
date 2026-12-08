@@ -20,6 +20,8 @@ date: 2025-12-04
 tags: []
 ---
 
+**2026-12-07**: Knit the body through the division row. Stopped before working on the yoke / joining the sleeves.
+
 **2026-11-29**: Took me at least 6 tries to cast on for the body :zany_face::gun:
 
 **2026-11-26**: Sleeve #2 done.
