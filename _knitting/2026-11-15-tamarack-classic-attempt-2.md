@@ -6,9 +6,9 @@ pattern: "Tamarack (Classic)"
 designer: 
 pattern_url: "https://www.ravelry.com/patterns/library/690200"
 status: in-progress
-started: "2025-12-04"
+started: "2026-11-15"
 completed: 
-cover: "https://images4-a.ravelrycache.com/uploads/alevtina/1182046574/IMG_0183_medium2.jpeg"
+cover: "https://images4-a.ravelrycache.com/uploads/alevtina/1188660525/IMG_0361_medium2.jpeg"
 yarn: "Knit Picks CotLin"
 colorway: "26996 Ash"
 yarn_url: "https://www.ravelry.com/yarns/library/knit-picks-cotlin"
@@ -16,9 +16,11 @@ rating:
 ravelry_url: "https://www.ravelry.com/projects/alevtina/tamarack-classic-2"
 ravelry_id: 37940885
 craft: "Knitting"
-date: 2025-12-04
+date: 2026-11-15
 tags: []
 ---
+
+**2026-12-13**: As I was close to binding off two days ago, I realized I had messed up on my raglan decreases. Tried to fix it in future rows and then went to bind off but the sloped bind-off was new to me and it all got screwed up. I unknit, like, 20 rows until I found where I skipped a decrease and redid the yoke with the correct decreases. Today I bound off the body, seamed the underarms, and wove in ends. Now I’m blocking so I can pick up stitches for the shawl collar band. Eee!
 
 **2026-12-07**: Knit the body through the division row. Stopped before working on the yoke / joining the sleeves.
 
