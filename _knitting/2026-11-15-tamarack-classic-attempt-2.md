@@ -20,6 +20,8 @@ date: 2026-11-15
 tags: []
 ---
 
+**2026-12-14**: Threw it in the dryer and wow. Such even stitches! Looks so nice! I’m excited to finish it but I feel intimidated by the button/collar band. To prepare, I watched this video by Suzanne Bryan and am feeling emboldened: https://youtu.be/AfU-6QHNlDw Now I just need a day when I can concentrate on this (i.e., not as I’m watching TV and falling asleep on the couch after work) and I should be good to go!
+
 **2026-12-13**: As I was close to binding off two days ago, I realized I had messed up on my raglan decreases. Tried to fix it in future rows and then went to bind off but the sloped bind-off was new to me and it all got screwed up. I unknit, like, 20 rows until I found where I skipped a decrease and redid the yoke with the correct decreases. Today I bound off the body, seamed the underarms, and wove in ends. Now I’m blocking so I can pick up stitches for the shawl collar band. Eee!
 
 **2026-12-07**: Knit the body through the division row. Stopped before working on the yoke / joining the sleeves.
