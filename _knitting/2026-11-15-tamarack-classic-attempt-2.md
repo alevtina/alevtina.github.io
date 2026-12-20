@@ -20,6 +20,8 @@ date: 2026-11-15
 tags: []
 ---
 
+**2026-12-19**: When the collar folds back, the wrong side of the band shows. Wraps on stitches that are purls on the right side left visible bars on the wrong side. Wraps on right-side knits hid among the wrong-side purl bumps. So I moved those turn points by 1 stitch so that every wrap lands on a right-side knit.
+
 **2026-12-16**: Watched a video by Brooklyn Tweed about wrap & turn short rows in ribbing: https://youtu.be/OhNCHgNF1yg Only knit one row, did not actually W&T yet. I’ll need to deconstruct the Brooklyn Tweed video to make sure I get it right every time. Ribbing and a WS and a RS all make for the need to tread carefully!
 
 **2026-12-15**: Took a few tries but I picked up the number of stitches required by the pattern. Is it how many my actual sweater requires? We’ll see! I didn’t actually knit anything yet because I’m so afraid of screwing it up!
