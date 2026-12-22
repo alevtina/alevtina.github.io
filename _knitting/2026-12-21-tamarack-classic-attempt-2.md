@@ -5,20 +5,24 @@ category: "Sweater"
 pattern: "Tamarack (Classic)"
 designer: 
 pattern_url: "https://www.ravelry.com/patterns/library/690200"
-status: in-progress
+status: finished
 started: "2026-11-15"
-completed: 
-cover: "https://images4-a.ravelrycache.com/uploads/alevtina/1188660525/IMG_0361_medium2.jpeg"
+completed: "2026-12-21"
+cover: "https://images4-a.ravelrycache.com/uploads/alevtina/1190739187/IMG_0420_medium2.jpeg"
 yarn: "Knit Picks CotLin"
 colorway: "26996 Ash"
 yarn_url: "https://www.ravelry.com/yarns/library/knit-picks-cotlin"
-rating: 
+rating: 3
 ravelry_url: "https://www.ravelry.com/projects/alevtina/tamarack-classic-2"
 ravelry_id: 37940885
 craft: "Knitting"
-date: 2026-11-15
+date: 2026-12-21
 tags: []
 ---
+
+**2026-12-21**: I mattress stitched the patch pockets on, using DPNs as basting lines along one column and one row. They kept the placement straight, and the darning needle slid right along them.
+
+**2026-12-20**: A regular bind-off made the lower fronts curve outward, and cotton-linen won't block that out. It took three tries, but a regular bind-off (in pattern) on an 8 mm needle finally got the collar edge to lie flat.
 
 **2026-12-19**: When the collar folds back, the wrong side of the band shows. Wraps on stitches that are purls on the right side left visible bars on the wrong side. Wraps on right-side knits hid among the wrong-side purl bumps. So I moved those turn points by 1 stitch so that every wrap lands on a right-side knit.
 
