@@ -8,7 +8,7 @@ pattern_url: "https://www.ravelry.com/patterns/library/690200"
 status: finished
 started: "2026-11-15"
 completed: "2026-12-21"
-cover: "https://images4-a.ravelrycache.com/uploads/alevtina/1190739187/IMG_0420_medium2.jpeg"
+cover: "https://images4-a.ravelrycache.com/uploads/alevtina/1192885257/IMG_0479_medium2.jpeg"
 yarn: "Knit Picks CotLin"
 colorway: "26996 Ash"
 yarn_url: "https://www.ravelry.com/yarns/library/knit-picks-cotlin"
@@ -20,7 +20,7 @@ date: 2026-12-21
 tags: []
 ---
 
-**2026-12-21**: I mattress stitched the patch pockets on, using DPNs as basting lines along one column and one row. They kept the placement straight, and the darning needle slid right along them.
+**2026-12-21**: I mattress stitched the patch pockets on, using DPNs as basting lines along two columns (sides) and one row (bottom). They kept the placement straight, and the darning needle slid right along them.
 
 **2026-12-20**: A regular bind-off made the lower fronts curve outward, and cotton-linen won't block that out. It took three tries, but a regular bind-off (in pattern) on an 8 mm needle finally got the collar edge to lie flat.
 
