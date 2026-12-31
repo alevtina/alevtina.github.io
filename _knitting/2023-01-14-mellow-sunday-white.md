@@ -13,11 +13,11 @@ yarn: "Lion Brand Basic Stitch Anti-Pilling"
 colorway: "White"
 yarn_url: "https://www.ravelry.com/yarns/library/lion-brand-basic-stitch-anti-pilling"
 rating: 3
-ravelry_url: "https://www.ravelry.com/projects/alevtina/mellow-sunday-2"
+ravelry_url: "https://www.ravelry.com/projects/alevtina/mellow-sunday-4"
 ravelry_id: 31474478
 craft: "Knitting"
 date: 2023-01-14
-tags: []
+tags: ["child", "pullover", "seamless", "sweater", "topdown"]
 ---
 
 **2023-01-14**: One sleeve complete! I used [The Chilly Dog’s tutorial for picking up sleeve stitches](https://m.youtube.com/watch?v=euTp37dlhlM) but there’s still a gap :white_frowning_face:

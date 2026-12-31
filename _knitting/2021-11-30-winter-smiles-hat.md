@@ -8,7 +8,7 @@ pattern_url: "https://www.ravelry.com/patterns/library/1085491"
 status: finished
 started: "2021-11-27"
 completed: "2021-11-30"
-cover: 
+cover: "https://images4-a.ravelrycache.com/uploads/alevtina/1193305738/IMG_0533_medium2.jpeg"
 yarn: "Caron Simply Soft Heathers"
 colorway: "Grey Heather"
 yarn_url: "https://www.ravelry.com/yarns/library/caron-simply-soft-heathers"
@@ -17,7 +17,7 @@ ravelry_url: "https://www.ravelry.com/projects/alevtina/214-67-winter-smiles-hat
 ravelry_id: 29253240
 craft: "Knitting"
 date: 2021-11-30
-tags: []
+tags: ["beanie", "hat", "seamless"]
 ---
 
 My partner has this old, stretched out winter hat that he's has for many years. As long as I've known him, I've wanted to make him a new knit beanie. Maybe this is it?

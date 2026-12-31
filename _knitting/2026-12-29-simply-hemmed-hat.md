@@ -12,10 +12,10 @@ cover: "https://images4-a.ravelrycache.com/uploads/alevtina/1192881876/IMG_0522_
 yarn: "Knit Picks CotLin"
 colorway: "26996 Ash"
 yarn_url: "https://www.ravelry.com/yarns/library/knit-picks-cotlin"
-rating: 3
+rating: 4
 ravelry_url: "https://www.ravelry.com/projects/alevtina/simply-hemmed-hat"
 ravelry_id: 40756506
 craft: "Knitting"
 date: 2026-12-29
-tags: []
+tags: ["beanie", "hat", "seamless"]
 ---

@@ -17,7 +17,7 @@ ravelry_url: "https://www.ravelry.com/projects/alevtina/tamarack-classic-2"
 ravelry_id: 37940885
 craft: "Knitting"
 date: 2026-12-21
-tags: []
+tags: ["cardigan", "mens", "raglan", "sweater"]
 ---
 
 **2026-12-21**: I mattress stitched the patch pockets on, using DPNs as basting lines along two columns (sides) and one row (bottom). They kept the placement straight, and the darning needle slid right along them.

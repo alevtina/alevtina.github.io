@@ -17,7 +17,7 @@ ravelry_url: "https://www.ravelry.com/projects/alevtina/sugarplums-blanket"
 ravelry_id: 33157139
 craft: "Knitting"
 date: 2023-11-04
-tags: []
+tags: ["baby", "blanket", "cable"]
 ---
 
 Modifications made to the pattern:

@@ -17,7 +17,7 @@ ravelry_url: "https://www.ravelry.com/projects/alevtina/little-pumpkin-hat-2"
 ravelry_id: 37964496
 craft: "Knitting"
 date: 2025-12-07
-tags: []
+tags: ["baby", "beanie", "cap", "earflaps", "hat"]
 ---
 
 To cast on loosely, I used US 10.5 needles to use the long-tail cast on method.

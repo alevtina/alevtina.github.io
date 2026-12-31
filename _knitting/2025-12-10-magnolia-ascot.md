@@ -17,7 +17,7 @@ ravelry_url: "https://www.ravelry.com/projects/alevtina/magnolia-ascot"
 ravelry_id: 37986185
 craft: "Knitting"
 date: 2025-12-10
-tags: []
+tags: ["scarf"]
 ---
 
 Made for my toddler niece so sized everything down. Worked up to only 29sts at its widest. Made the keyhole half as long as the pattern swaps. Piece measured approximately 20” before making the second tip.

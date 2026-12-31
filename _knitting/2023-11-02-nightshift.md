@@ -17,7 +17,7 @@ ravelry_url: "https://www.ravelry.com/projects/alevtina/nightshift"
 ravelry_id: 31609773
 craft: "Knitting"
 date: 2023-11-02
-tags: []
+tags: ["mosaic", "scarf", "shawl"]
 ---
 
 **2023-11-02**: Woohoo! All the ends have been woven in! The I-cord edges are great for hiding tails :shushing_face:

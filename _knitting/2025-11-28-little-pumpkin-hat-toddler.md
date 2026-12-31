@@ -17,7 +17,7 @@ ravelry_url: "https://www.ravelry.com/projects/alevtina/little-pumpkin-hat"
 ravelry_id: 37880808
 craft: "Knitting"
 date: 2025-11-28
-tags: []
+tags: ["beanie", "cap", "earflaps", "hat", "toddler", "pompom", "seamless"]
 ---
 
 **2025-11-30**: Added a white pompom!
